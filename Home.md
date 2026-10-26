@@ -1,1 +1,41 @@
-Welcome to the Rider_Agents_Usage wiki!
+# AgentMeter Wiki
+
+AgentMeter brings AI-provider quotas, reset times and supported local usage statistics into one view. Choose the Rider/JetBrains plugin, standalone Windows application, Chrome/Edge extension, VS Code extension or Visual Studio extension for your workflow.
+
+**Start here:** [[Getting Started|Getting-Started]] · [[Installation and Downloads|Installation-and-Downloads]] · [[Troubleshooting]]
+
+## Choose your edition
+
+| Edition | What it provides | Guide |
+| --- | --- | --- |
+| Rider / JetBrains | IDE Tool Window, status widgets, quota history, optional weekly insights and games | [[Rider and JetBrains|Rider-and-JetBrains]] |
+| Windows desktop | Dashboard, tray application, floating widget, ten provider integrations | [[Windows Desktop|Windows-Desktop]] |
+| Chrome / Edge | Browser popup, optional page bar and website-session quota reads | [[Chrome and Edge|Chrome-and-Edge]] |
+| Visual Studio Code | Codex and Copilot quotas in a sidebar and status indicators | [[Visual Studio Code|Visual-Studio-Code]] |
+| Visual Studio | Codex and Copilot quotas in a native IDE Tool Window | [[Visual Studio]] |
+
+## Learn how the numbers work
+
+- [[Provider Compatibility|Provider-Compatibility]] compares available integrations.
+- [[Understanding Quotas|Understanding-Quotas]] explains remaining versus consumed quota, local costs, key budgets and cached readings.
+- [[Accounts and Authentication|Accounts-and-Authentication]] explains which official provider sessions you need.
+- [[Desktop Widget|Desktop-Widget]] covers Windows layouts, provider selection and behavior.
+- [[Privacy and Data|Privacy-and-Data]] explains credentials, local storage and deletion.
+- [[FAQ]] answers common setup and account questions.
+
+## Development and support
+
+- [[Development]] — prerequisites and commands for each application.
+- [[Architecture]] — boundaries, provider readers, coordinators and UI responsibilities.
+- [[Source Reading Guide|Source-Reading-Guide]] — source entry points.
+- [[Known Issues and Limitations|Known-Issues-and-Limitations]] — historical review findings and evidence limits.
+- [[Release History|Release-History]] — checked-in change history.
+- [[Support]] — useful information to include in an issue.
+
+## Version and availability
+
+This Wiki was prepared on **October 26, 2026**, from published source version **1.2.2**. The most recent downloadable GitHub release at preparation time is **1.2.1**. Source documentation may describe improvements that are absent from an older package. Check your installed version before comparing behavior.
+
+Download normal installation packages from [GitHub Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases). Marketplace submission bundles have been removed from release 1.2.1; they are not required for installation. Build completion, example screenshots and package availability do not establish live provider compatibility or Store approval.
+
+AgentMeter is an independent project. Provider trademarks belong to their respective owners. See the repository [MIT license](https://github.com/LarsNoerber/Rider_Agents_Usage/blob/main/LICENSE) and [distributed-product EULA](https://github.com/LarsNoerber/Rider_Agents_Usage/blob/main/EULA.md).
