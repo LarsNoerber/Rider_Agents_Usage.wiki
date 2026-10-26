@@ -26,15 +26,17 @@ AgentMeter brings AI-provider quotas, reset times and supported local usage stat
 ## Development and support
 
 - [[Development]] — prerequisites and commands for each application.
+- [[Contributing]] — reports and pull requests.
+- [[Release Process|Release-Process]] — packaging, checksums and publication.
 - [[Architecture]] — boundaries, provider readers, coordinators and UI responsibilities.
 - [[Source Reading Guide|Source-Reading-Guide]] — source entry points.
-- [[Known Issues and Limitations|Known-Issues-and-Limitations]] — historical review findings and evidence limits.
+- [[Known Issues and Limitations|Known-Issues-and-Limitations]] — integration limitations and evidence boundaries.
 - [[Release History|Release-History]] — checked-in change history.
 - [[Support]] — useful information to include in an issue.
 
 ## Version and availability
 
-This Wiki was prepared on **October 26, 2026**, from published source version **1.2.2**. The most recent downloadable GitHub release at preparation time is **1.2.1**. Source documentation may describe improvements that are absent from an older package. Check your installed version before comparing behavior.
+This Wiki was prepared on **October 26, 2026**, from published source version **1.2.2**. The current downloadable GitHub release is **1.2.2**. Source documentation may describe improvements that are absent from an older package. Check your installed version before comparing behavior.
 
 Download normal installation packages from [GitHub Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases). Marketplace submission bundles have been removed from release 1.2.1; they are not required for installation. Build completion, example screenshots and package availability do not establish live provider compatibility or Store approval.
 

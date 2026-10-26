@@ -35,6 +35,6 @@ OpenRouter's key budget can be shared by several clients using that key. No limi
 
 An unavailable value is not zero and does not prove that an account is signed out. A known connection can lack a supported quota. Conversely, a saved number does not establish current authentication.
 
-Saved readings keep their original observation time. They may belong to a previous account. Clear saved browser usage after changing accounts. Windows retains numeric values across restarts, while its chart history starts fresh when the process restarts. Historical provider-specific fallback limitations are documented in [[Known Issues and Limitations|Known-Issues-and-Limitations]].
+Saved readings keep their original observation time. They may belong to a previous account. Clear saved browser usage after changing accounts. Windows retains numeric values across restarts, while its chart history starts fresh when the process restarts. Provider-specific fallback limitations are documented in [[Known Issues and Limitations|Known-Issues-and-Limitations]].
 
 Charts show observed snapshots, not the provider's complete billing ledger. Gaps, resets, rounding and different observation times can explain differences between AgentMeter and a provider page.

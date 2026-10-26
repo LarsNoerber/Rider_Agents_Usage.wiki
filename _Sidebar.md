@@ -31,6 +31,9 @@
 ### Development
 
 - [[Development]]
+- [[Contributing]]
+- [[Code of Conduct|Code-of-Conduct]]
+- [[Release Process|Release-Process]]
 - [[Architecture]]
 - [[Source Reading Guide|Source-Reading-Guide]]
 - [[Known Issues and Limitations|Known-Issues-and-Limitations]]

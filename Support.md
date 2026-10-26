@@ -31,4 +31,4 @@ For documentation corrections, name the Wiki page, installed version and the ina
 
 ## Wiki provenance
 
-Initial Wiki preparation date: October 26, 2026. Source version: 1.2.2. Source revision: [`00dd87e19ef7`](https://github.com/LarsNoerber/Rider_Agents_Usage/commit/00dd87e19ef73186b5c7c9e77b1f050994740dcc). Latest published GitHub release observed: v1.2.1. The Wiki publication adds documentation only; it does not build, release, install or authenticate any edition.
+Initial Wiki preparation date: October 26, 2026. Source version: 1.2.2. Source revision: [`1d3424dde2ec`](https://github.com/LarsNoerber/Rider_Agents_Usage/commit/1d3424dde2ec53b28860f99071439708498b8c8b). GitHub release: v1.2.2. The Wiki documents the release; builds and publication are recorded in the GitHub release notes. Live provider checks and Store certification are separate.

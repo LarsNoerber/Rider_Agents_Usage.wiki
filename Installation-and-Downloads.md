@@ -2,20 +2,20 @@
 
 ## Available GitHub packages
 
-Open [Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases) and expand Assets. At Wiki preparation time, the latest release is [1.2.1](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.1), while source is version 1.2.2.
+Open [Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases) and expand Assets. The current release is [1.2.2](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.2), matching the shared source version.
 
-| File in release 1.2.1 | Intended use |
+| File in release 1.2.2 | Intended use |
 | --- | --- |
-| `agentmeter-1.2.1.zip` | Rider / JetBrains plugin |
-| `AgentMeter-1.2.1-windows-portable.zip` | Standalone Windows app |
-| `AgentMeter-1.2.1-win-x64.msix` | Unsigned Microsoft Store submission package; not a normally signed installer |
-| `AgentMeter-1.2.1-chrome.zip` | Chrome manual installation |
-| `AgentMeter-1.2.1-chromium.zip` | Edge manual installation |
-| `agents-usage-vscode-1.2.1.vsix` | Visual Studio Code |
-| `agents-usage-visualstudio-1.2.1.vsix` | Visual Studio 2022/2026 x64 |
+| `agentmeter-1.2.2.zip` | Rider / JetBrains plugin |
+| `AgentMeter-1.2.2-windows-portable.zip` | Standalone Windows app |
+| `AgentMeter-1.2.2-win-x64.msix` | Unsigned Microsoft Store submission package; not a normally signed installer |
+| `AgentMeter-1.2.2-chrome.zip` | Chrome manual installation |
+| `AgentMeter-1.2.2-chromium.zip` | Edge manual installation |
+| `agents-usage-vscode-1.2.2.vsix` | Visual Studio Code |
+| `agents-usage-visualstudio-1.2.2.vsix` | Visual Studio 2022/2026 x64 |
 | `SHA256SUMS.txt` | Published release checksums |
 
-Marketplace submission bundles and media archives are no longer release assets. Some historical release notes and checksum entries may still refer to removed files. Download only the installation package for your application.
+Marketplace submission bundles and media archives are no longer release assets. Release 1.2.1 has also been cleaned up: its notes and checksums now describe only the remaining installation assets. Download only the installation package for your application.
 
 ## Rider / JetBrains
 

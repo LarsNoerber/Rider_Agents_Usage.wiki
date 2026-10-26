@@ -1,6 +1,6 @@
 # AgentMeter for Visual Studio Code
 
-> Edition guide based on the published source documentation. Source version: **1.2.2**; the latest published GitHub release at preparation time is **1.2.1**. Features in source may be newer than installed packages.
+> Edition guide based on the published source documentation. Source version: **1.2.2**; the GitHub release is **1.2.2**. Features in source may be newer than installed packages.
 
 
 This edition supports Codex and Copilot. The standalone Windows app's additional providers, tray and floating bar

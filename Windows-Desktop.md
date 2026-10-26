@@ -1,6 +1,6 @@
 # AgentMeter for Windows
 
-> Edition guide based on the published source documentation. Source version: **1.2.2**; the latest published GitHub release at preparation time is **1.2.1**. Features in source may be newer than installed packages.
+> Edition guide based on the published source documentation. Source version: **1.2.2**; the GitHub release is **1.2.2**. Features in source may be newer than installed packages.
 
 
 A standalone .NET 10 WPF window showing provider-reported quotas, balances and recorded local usage without a running

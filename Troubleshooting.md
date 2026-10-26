@@ -58,4 +58,4 @@ Run `AgentMeter.exe --diagnose-gemini` for one bounded read without opening the 
 
 ## Before reporting
 
-Read [[Known Issues and Limitations|Known-Issues-and-Limitations]], which records historical static findings rather than completed runtime verification. Follow [[Support]] with a reproducible sequence and redacted evidence. Do not delete provider credential stores as a general troubleshooting step.
+Read [[Known Issues and Limitations|Known-Issues-and-Limitations]], which records integration limits and evidence boundaries. Follow [[Support]] with a reproducible sequence and redacted evidence. Do not delete provider credential stores as a general troubleshooting step.

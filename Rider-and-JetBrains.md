@@ -1,6 +1,6 @@
 # AgentMeter for Rider and JetBrains IDEs
 
-> Edition guide based on the published source documentation. Source version: **1.2.2**; the latest published GitHub release at preparation time is **1.2.1**. Features in source may be newer than installed packages.
+> Edition guide based on the published source documentation. Source version: **1.2.2**; the GitHub release is **1.2.2**. Features in source may be newer than installed packages.
 
 This edition shows provider quotas in IDE status widgets and the AgentMeter Tool Window. Supported providers: Codex, JetBrains AI, Copilot, Claude and Cursor. For other applications, start with [[Getting Started|Getting-Started]].
 
@@ -25,7 +25,7 @@ This edition shows provider quotas in IDE status widgets and the AgentMeter Tool
 - English interface, tooltips, settings, and error messages.
 - Click the subscription badge for a usage chart with distinct colored series,
   consumed percentages, reset countdowns and rings, and selectable 1/6/24-hour views.
-  The local 24-hour history records background observations while selected provider services run; it cannot reconstruct past
+  The local 24-hour history records observations in background provider services; it cannot reconstruct past
   account usage. Observation gaps and quota resets are kept separate.
 - Use the **Weekly** and **Games** checkboxes in configuration to activate or deactivate those areas. Both are off
   by default on a fresh installation. Choices survive
