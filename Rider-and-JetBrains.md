@@ -1,8 +1,8 @@
 # AgentMeter for Rider and JetBrains IDEs
 
-> Edition guide based on the published source documentation. Source version: **1.2.4**; the GitHub release is **1.2.4**. Features in source may be newer than installed packages.
+> JetBrains package and shared source version: **1.2.5**. [Download the plugin ZIP](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/download/v1.2.5/agentmeter-1.2.5.zip). Other editor and desktop/browser packages remain at **1.2.4**.
 
-This edition shows provider quotas in IDE status widgets and the AgentMeter Tool Window. Supported providers: Codex, JetBrains AI, Copilot, Claude and Cursor. For other applications, start with [[Getting Started|Getting-Started]].
+This edition shows provider quotas in IDE status widgets and the AgentMeter Tool Window. Supported providers: Codex, JetBrains AI, Copilot, Claude, Cursor and the optional Gemini integration from Android Studio. For other applications, start with [[Getting Started|Getting-Started]].
 
 ## Features
 
@@ -55,6 +55,14 @@ read.
 These account endpoints and local formats can change. Credentials stay in memory for provider requests, are never
 printed or copied into plugin settings/history, and are not sent to other services. Redirects are disabled. No
 provider login or token refresh is performed by this plugin.
+
+## Gemini model quotas
+
+When the Gemini plugin is loaded, AgentMeter reads the matching Consumer (Free or paid), Business or Enterprise quota service without reading credentials. Each reported model has its own remaining percentage and available reset time. The subscription badge uses Gemini's public tier name or its explicit Free classification.
+
+Gemini defaults to enabled in Android Studio when no selection is stored. Under **Visible agents**, keep **All models in status bar (including new models)** or turn that option off and select individual models. Selecting no status models hides the Gemini widget while the overview retains all reported quotas. Provider activation still controls polling.
+
+Gemini controls quota updates. AgentMeter labels successful reads as local state reads and shows measurement age as unknown. The user confirmed operation in Android Studio and Rider; not every account tier was independently checked live.
 
 ## Usage preview
 

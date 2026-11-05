@@ -11,7 +11,7 @@ expired sessions or changed provider interfaces produce unavailable results. A c
 | GitHub Copilot         | Consumed quota                       | Consumed quota                      | Consumed quota  | Consumed quota  |
 | Claude Code            | Subscription quota / recorded tokens | Subscription quota / connection     | Not included    | Not included    |
 | Cursor                 | Consumed quota                       | Consumed quota                      | Not included    | Not included    |
-| Gemini                 | Not included                         | CLI/Workspace / Apps quota          | Not included    | Not included    |
+| Gemini                 | Android Studio model remaining quota                         | CLI/Workspace / Apps quota          | Not included    | Not included    |
 | OpenRouter             | Not included                         | Key budget / spending               | Not included    | Not included    |
 | Kilo                   | Not included                         | Gateway balance / local usage       | Not included    | Not included    |
 | Cline                  | Not included                         | Configured connection / local usage | Not included    | Not included    |

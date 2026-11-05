@@ -3,6 +3,10 @@
 
 Code and functionality changes to the Rider / JetBrains add-in.
 
+## 1.2.5 - 2026-11-05
+
+[JetBrains release: Gemini model quotas](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.5). Includes the plugin ZIP and SHA-256 checksum. Adds per-model remaining quotas, status model selection, account-specific quota services, reported plans including explicitly identified Free accounts, and accurate local-read freshness labels. The user confirmed live operation in Android Studio and Rider. Clean-checkout packaging succeeded without automated tests; not every account tier was independently checked. Other editions retain release 1.2.4.
+
 ## 1.2.4 - 2026-11-05
 
 [Complete release, all five editions](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.4). Seven installation assets and SHA-256 checksums; includes editor provider/selection/icon updates and Rider settings/Android Studio fixes. Builds succeeded; live account checks and Store certification were not performed. Windows MSIX is unsigned.
