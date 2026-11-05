@@ -11,8 +11,8 @@ AgentMeter brings AI-provider quotas, reset times and supported local usage stat
 | Rider / JetBrains | IDE Tool Window, status widgets, quota history, optional weekly insights and games | [[Rider and JetBrains|Rider-and-JetBrains]] |
 | Windows desktop | Dashboard, tray application, floating widget, ten provider integrations | [[Windows Desktop|Windows-Desktop]] |
 | Chrome / Edge | Browser popup, optional page bar and website-session quota reads | [[Chrome and Edge|Chrome-and-Edge]] |
-| Visual Studio Code | Codex and Copilot quotas in a sidebar and status indicators | [[Visual Studio Code|Visual-Studio-Code]] |
-| Visual Studio | Codex and Copilot quotas in a native IDE Tool Window | [[Visual Studio]] |
+| Visual Studio Code | Codex, Copilot, Claude Code and Cursor quotas in a sidebar and status indicators | [[Visual Studio Code|Visual-Studio-Code]] |
+| Visual Studio | Codex, Copilot, Claude Code and Cursor quotas in a native IDE Tool Window | [[Visual Studio]] |
 
 ## Learn how the numbers work
 
@@ -36,7 +36,7 @@ AgentMeter brings AI-provider quotas, reset times and supported local usage stat
 
 ## Version and availability
 
-This Wiki was prepared on **October 26, 2026**, from published source version **1.2.2**. The current downloadable GitHub release is **1.2.2**. Source documentation may describe improvements that are absent from an older package. Check your installed version before comparing behavior.
+This Wiki was prepared on **November 5, 2026**, from published source version **1.2.4**. The current downloadable GitHub release is **1.2.4**. Source documentation may describe improvements that are absent from an older package. Check your installed version before comparing behavior.
 
 Download normal installation packages from [GitHub Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases). Marketplace submission bundles have been removed from release 1.2.1; they are not required for installation. Build completion, example screenshots and package availability do not establish live provider compatibility or Store approval.
 

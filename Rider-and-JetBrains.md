@@ -1,6 +1,6 @@
 # AgentMeter for Rider and JetBrains IDEs
 
-> Edition guide based on the published source documentation. Source version: **1.2.2**; the GitHub release is **1.2.2**. Features in source may be newer than installed packages.
+> Edition guide based on the published source documentation. Source version: **1.2.4**; the GitHub release is **1.2.4**. Features in source may be newer than installed packages.
 
 This edition shows provider quotas in IDE status widgets and the AgentMeter Tool Window. Supported providers: Codex, JetBrains AI, Copilot, Claude and Cursor. For other applications, start with [[Getting Started|Getting-Started]].
 

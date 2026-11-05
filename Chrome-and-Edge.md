@@ -1,6 +1,6 @@
 # AgentMeter for Chrome and Edge
 
-> Edition guide based on the published source documentation. Source version: **1.2.2**; the GitHub release is **1.2.2**. Features in source may be newer than installed packages.
+> Edition guide based on the published source documentation. Source version: **1.2.4**; the GitHub release is **1.2.4**. Features in source may be newer than installed packages.
 
 
 A standalone Manifest V3 extension with a floating AgentMeter bar, quota details and a compact toolbar badge.
@@ -32,11 +32,11 @@ Gemini and Claude show session and weekly values; Codex keeps `OpenAi | D=<perce
 
 ### Release downloads
 
-All editions share version **1.2.2**. Download the browser packages from the
-[GitHub release](https://github.com/larsnoerber/Rider_Agents_Usage/releases/tag/v1.2.2):
+All editions share version **1.2.4**. Download the browser packages from the
+[GitHub release](https://github.com/larsnoerber/Rider_Agents_Usage/releases/tag/v1.2.4):
 
-- `AgentMeter-1.2.2-chromium.zip` for Edge.
-- `AgentMeter-1.2.2-chrome.zip` for Chrome.
+- `AgentMeter-1.2.4-chromium.zip` for Edge.
+- `AgentMeter-1.2.4-chrome.zip` for Chrome.
 
 For manual installation, extract the package and select its folder with **Load unpacked** on the browser's
 Extensions page after enabling Developer mode. Store acceptance is separate from these release downloads.

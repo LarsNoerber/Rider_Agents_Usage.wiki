@@ -3,6 +3,10 @@
 
 Code and functionality changes to the Rider / JetBrains add-in.
 
+## 1.2.4 - 2026-11-05
+
+[Complete release, all five editions](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.4). Seven installation assets and SHA-256 checksums; includes editor provider/selection/icon updates and Rider settings/Android Studio fixes. Builds succeeded; live account checks and Store certification were not performed. Windows MSIX is unsigned.
+
 ## 1.2.2 - 2026-10-26
 
 - Publish the comprehensive AgentMeter Wiki and add prominent setup, download and troubleshooting links.

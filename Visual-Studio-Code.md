@@ -1,11 +1,11 @@
 # AgentMeter for Visual Studio Code
 
-> Edition guide based on the published source documentation. Source version: **1.2.2**; the GitHub release is **1.2.2**. Features in source may be newer than installed packages.
+> Edition guide based on the published source documentation. Source version: **1.2.4**; the GitHub release is **1.2.4**. Features in source may be newer than installed packages.
 
 
-This edition supports Codex and Copilot. The standalone Windows app's additional providers, tray and floating bar
+This edition supports Codex, Copilot, Claude Code and Cursor. The standalone Windows app's additional providers, tray and floating bar
 belong to a separate executable, not this extension. See [edition comparison](https://github.com/LarsNoerber/Rider_Agents_Usage/wiki/Provider-Compatibility) and the
-[documentation index](https://github.com/LarsNoerber/Rider_Agents_Usage/blob/main/docs/README.md). The shared source version is 1.2.2.
+[documentation index](https://github.com/LarsNoerber/Rider_Agents_Usage/blob/main/docs/README.md). The shared source version is 1.2.4.
 
 The VS Code extension reads the provider-reported OpenAI Codex 5-hour and weekly quotas from the locally installed
 Codex CLI app-server. It displays remaining percentages and reset times in the AgentMeter Activity Bar view and an
@@ -49,3 +49,7 @@ For repository setup and the combined Rider and VS Code build, see
 the [development guide](https://github.com/larsnoerber/Rider_Agents_Usage/blob/main/docs/DEVELOPMENT.md).
 
 This independent extension is not affiliated with or endorsed by OpenAI. Codex is a trademark of OpenAI.
+
+## 1.2.4 update
+
+Claude Code subscription quotas and Cursor consumption now join Codex and Copilot. Both editors show plans, quota indicators and session-local weekly observations. VS Code offers four independent provider checkboxes directly in Usage; Visual Studio uses Tools > Options > AgentMeter > General. Portal icons and Marketplace illustrations have been updated. Local Claude token statistics, games and richer Rider charts remain specific to Rider.
