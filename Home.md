@@ -36,7 +36,7 @@ AgentMeter brings AI-provider quotas, reset times and supported local usage stat
 
 ## Version and availability
 
-The latest JetBrains package is [**1.2.5**](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.5), adding Gemini model quotas and status model selection. Other editions retain their **1.2.4** downloads. The shared source version is **1.2.5**. Updated November 5, 2026; check the edition and installed package version before comparing behavior.
+The latest JetBrains package is [**1.2.6**](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.6), adding Gemini model quotas and status model selection. Other editions retain their **1.2.4** downloads. The shared source version is **1.2.6**. Updated November 5, 2026; check the edition and installed package version before comparing behavior.
 
 Download normal installation packages from [GitHub Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases). Marketplace submission bundles have been removed from release 1.2.1; they are not required for installation. Build completion, example screenshots and package availability do not establish live provider compatibility or Store approval.
 

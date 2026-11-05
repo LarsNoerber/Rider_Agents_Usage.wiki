@@ -2,14 +2,14 @@
 
 ## Available GitHub packages
 
-The latest JetBrains release is [1.2.5](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.5), built from source commit `0641231ab7f234910f03fb9ec26489a5e8cac198`.
+The latest JetBrains release is [1.2.6](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.6), built from source commit `29b85eb0ee05b7028487a58dd32a4efce6e0cf4f`.
 
-| File in release 1.2.5 | Intended use |
+| File in release 1.2.6 | Intended use |
 | --- | --- |
-| [`agentmeter-1.2.5.zip`](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/download/v1.2.5/agentmeter-1.2.5.zip) | Rider / JetBrains plugin with optional Gemini model quotas |
-| [`SHA256SUMS.txt`](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/download/v1.2.5/SHA256SUMS.txt) | Plugin ZIP checksum |
+| [`agentmeter-1.2.6.zip`](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/download/v1.2.6/agentmeter-1.2.6.zip) | Rider / JetBrains plugin with optional Gemini model quotas |
+| [`SHA256SUMS.txt`](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/download/v1.2.6/SHA256SUMS.txt) | Plugin ZIP checksum |
 
-Version 1.2.5 updates the JetBrains package only. Other editions remain available in [release 1.2.4](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.4):
+Version 1.2.6 updates the JetBrains package only. Other editions remain available in [release 1.2.4](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.4):
 
 | File in release 1.2.4 | Intended use |
 | --- | --- |
