@@ -1,5 +1,7 @@
 # AgentMeter Wiki
 
+<p><img src="https://raw.githubusercontent.com/LarsNoerber/Rider_Agents_Usage/main/docs/images/agents-usage-logo.png?v=1.2.13" alt="AgentMeter logo" width="160"/></p>
+
 AgentMeter brings AI-provider quotas, reset times and supported local usage statistics into one view. Choose the Rider/JetBrains plugin, standalone Windows application, Chrome/Edge extension, VS Code extension or Visual Studio extension for your workflow.
 
 **Start here:** [[Getting Started|Getting-Started]] · [[Installation and Downloads|Installation-and-Downloads]] · [[Troubleshooting]]
@@ -36,7 +38,7 @@ AgentMeter brings AI-provider quotas, reset times and supported local usage stat
 
 ## Version and availability
 
-The latest JetBrains package is [**1.2.6**](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.6), adding Gemini model quotas and status model selection. Other editions retain their **1.2.4** downloads. The shared source version is **1.2.6**. Updated November 5, 2026; check the edition and installed package version before comparing behavior.
+The latest JetBrains package is [**1.2.6**](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/tag/v1.2.6), adding Gemini model quotas and status model selection. Other editions retain their **1.2.4** downloads. The shared source/build version is **1.2.13**, with the same shaded AgentMeter logo across all editions. Version 1.2.13 Store packages have been built locally; they have not been uploaded or published as a GitHub release. Updated November 13, 2026; check the edition and installed package version before comparing behavior.
 
 Download normal installation packages from [GitHub Releases](https://github.com/LarsNoerber/Rider_Agents_Usage/releases). Marketplace submission bundles have been removed from release 1.2.1; they are not required for installation. Build completion, example screenshots and package availability do not establish live provider compatibility or Store approval.
 

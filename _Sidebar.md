@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/LarsNoerber/Rider_Agents_Usage/main/docs/images/agents-usage-logo.png?v=1.2.13" alt="AgentMeter logo" width="48"/>
+
 ### AgentMeter
 
 [[Home]]

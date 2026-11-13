@@ -1,5 +1,7 @@
 # AgentMeter for Rider and JetBrains IDEs
 
+<p><img src="https://raw.githubusercontent.com/LarsNoerber/Rider_Agents_Usage/main/docs/images/agents-usage-logo.png?v=1.2.13" alt="AgentMeter logo" width="160"/></p>
+
 > JetBrains package and shared source version: **1.2.6**. [Download the plugin ZIP](https://github.com/LarsNoerber/Rider_Agents_Usage/releases/download/v1.2.6/agentmeter-1.2.6.zip). Other editor and desktop/browser packages remain at **1.2.4**.
 
 This edition shows provider quotas in IDE status widgets and the AgentMeter Tool Window. Supported providers: Codex, JetBrains AI, Copilot, Claude, Cursor and the optional Gemini integration from Android Studio. For other applications, start with [[Getting Started|Getting-Started]].

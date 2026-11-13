@@ -1,5 +1,7 @@
 # AgentMeter for Visual Studio Code
 
+<p><img src="https://raw.githubusercontent.com/LarsNoerber/Rider_Agents_Usage/main/docs/images/agents-usage-logo.png?v=1.2.13" alt="AgentMeter logo" width="160"/></p>
+
 > Edition guide based on the published source documentation. Source version: **1.2.4**; the GitHub release is **1.2.4**. Features in source may be newer than installed packages.
 
 
